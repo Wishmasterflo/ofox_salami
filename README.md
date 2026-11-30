@@ -4,6 +4,9 @@
 ## OrangeFox Recovery Project Oneplus 11
 ## Changelog
 
+# 30-Nov-2026 R12.0 V12
+ - Synced with latest Orangefox R12.0 release Changes
+   
 # 07-May-2026 R12.0 V11
  - New Orangefox R12.0 with new UI look
  - Synced with latest Orangefox R12.0 release Changes
